@@ -26,7 +26,7 @@ public class DayThreeTests
             ".#........#",
             "#.##...#...",
             "#...##....#",
-            ".#..#...#.#"
+            ".#..#...#.#",
         };
 
         var actual = _underTest.PartOne(input);

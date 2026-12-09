@@ -45,7 +45,7 @@ public class Day09 : IDayPartOne, IDayPartTwo
             new(0, 0),
             new(0, 0),
             new(0, 0),
-            new(0, 0)
+            new(0, 0),
         };
 
         foreach (var motion in input)
@@ -139,7 +139,7 @@ public static class CoordinateExtensions
             "L" => currentPosition.MoveLeft(),
             "U" => currentPosition.MoveUp(),
             "D" => currentPosition.MoveDown(),
-            _ => currentPosition
+            _ => currentPosition,
         };
     }
 }

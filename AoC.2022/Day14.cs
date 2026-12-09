@@ -16,8 +16,8 @@ public class Day14 : IDayPartOne, IDayPartTwo
         {
             var rockPath = new RockPath(path);
             rockPaths.Add(rockPath);
-            rockPaths.ForEach(
-                rp => rp.PathCoordinates.ToList().ForEach(pc => occupiedPoints.Add(pc))
+            rockPaths.ForEach(rp =>
+                rp.PathCoordinates.ToList().ForEach(pc => occupiedPoints.Add(pc))
             );
         }
 
@@ -46,8 +46,8 @@ public class Day14 : IDayPartOne, IDayPartTwo
                 sandPosition = flowPoint;
             }
 
-            var hasOccupiedPointsBelow = occupiedPoints.Any(
-                c => c.X == sandPosition.X && c.Y > sandPosition.Y
+            var hasOccupiedPointsBelow = occupiedPoints.Any(c =>
+                c.X == sandPosition.X && c.Y > sandPosition.Y
             );
 
             isSandFallingIntoTheAbyss = !hasOccupiedPointsBelow;
@@ -66,8 +66,8 @@ public class Day14 : IDayPartOne, IDayPartTwo
         {
             var rockPath = new RockPath(path);
             rockPaths.Add(rockPath);
-            rockPaths.ForEach(
-                rp => rp.PathCoordinates.ToList().ForEach(pc => occupiedPoints.Add(pc))
+            rockPaths.ForEach(rp =>
+                rp.PathCoordinates.ToList().ForEach(pc => occupiedPoints.Add(pc))
             );
         }
 

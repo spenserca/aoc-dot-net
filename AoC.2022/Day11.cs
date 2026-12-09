@@ -170,7 +170,7 @@ public class Day11 : IDayPartOne, IDayPartTwo
                 "-" => itemWorryLevel - int.Parse(operationValue),
                 "*" => itemWorryLevel * int.Parse(operationValue),
                 "/" => itemWorryLevel / int.Parse(operationValue),
-                _ => int.Parse(operationValue)
+                _ => int.Parse(operationValue),
             };
         }
 

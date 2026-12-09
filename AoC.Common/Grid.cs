@@ -34,7 +34,7 @@ public class Grid
             Direction.Down => GetValueAtLocation(current.X, current.Y + 1),
             Direction.Left => GetValueAtLocation(current.X - 1, current.Y),
             Direction.Right => GetValueAtLocation(current.X + 1, current.Y),
-            _ => null
+            _ => null,
         };
     }
 

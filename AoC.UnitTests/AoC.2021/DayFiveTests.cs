@@ -27,7 +27,7 @@ public class DayFiveTests
             "0,9 -> 2,9",
             "3,4 -> 1,4",
             "0,0 -> 8,8",
-            "5,5 -> 8,2"
+            "5,5 -> 8,2",
         };
 
         var actual = _underTest.PartOne(input);
@@ -64,7 +64,7 @@ public class DayFiveTests
             "0,9 -> 2,9",
             "3,4 -> 1,4",
             "0,0 -> 8,8",
-            "5,5 -> 8,2"
+            "5,5 -> 8,2",
         };
 
         var actual = _underTest.PartTwo(input);

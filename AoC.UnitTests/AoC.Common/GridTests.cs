@@ -21,7 +21,7 @@ public class GridTests(ITestOutputHelper logger)
             ".#..^.....",
             "........#.",
             "#.........",
-            "......#..."
+            "......#...",
         };
         var expected =
             $"....#.....{Environment.NewLine}.........#{Environment.NewLine}..........{Environment.NewLine}..#.......{Environment.NewLine}.......#..{Environment.NewLine}..........{Environment.NewLine}.#..^.....{Environment.NewLine}........#.{Environment.NewLine}#.........{Environment.NewLine}......#...";
@@ -46,7 +46,7 @@ public class GridTests(ITestOutputHelper logger)
             ".#..^.....",
             "........#.",
             "#.........",
-            "......#..."
+            "......#...",
         };
 
         var actual = new Grid(input).GetByValue("^");
@@ -88,7 +88,7 @@ public class GridTests(ITestOutputHelper logger)
             ".#..^.....",
             "........#.",
             "#.........",
-            "......#..."
+            "......#...",
         };
 
         var actual = new Grid(input).GetValueInDirection(
@@ -130,7 +130,7 @@ public class GridTests(ITestOutputHelper logger)
             ".#..^.....",
             "........#.",
             "#.........",
-            "......#..."
+            "......#...",
         };
 
         var actual = new Grid(input).GetValueInDirection(

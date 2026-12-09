@@ -30,7 +30,7 @@ public class Day01Tests
             "8000",
             "9000",
             "",
-            "10000"
+            "10000",
         };
 
         var actual = _underTest.PartOne(input);
@@ -71,7 +71,7 @@ public class Day01Tests
             "8000",
             "9000",
             "",
-            "10000"
+            "10000",
         };
 
         var actual = _underTest.PartTwo(input);

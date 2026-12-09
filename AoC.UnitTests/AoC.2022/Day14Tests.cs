@@ -16,7 +16,7 @@ public class Day14Tests
     )]
     public void DayFourteenPartOne_TestInput()
     {
-        var input = new[] { "498,4 -> 498,6 -> 496,6", "503,4 -> 502,4 -> 502,9 -> 494,9", };
+        var input = new[] { "498,4 -> 498,6 -> 496,6", "503,4 -> 502,4 -> 502,9 -> 494,9" };
 
         var actual = _underTest.PartOne(input);
 
@@ -39,7 +39,7 @@ public class Day14Tests
     )]
     public void DayFourteenPartTwo_TestInput()
     {
-        var input = new[] { "498,4 -> 498,6 -> 496,6", "503,4 -> 502,4 -> 502,9 -> 494,9", };
+        var input = new[] { "498,4 -> 498,6 -> 496,6", "503,4 -> 502,4 -> 502,9 -> 494,9" };
 
         var actual = _underTest.PartTwo(input);
 

@@ -22,8 +22,8 @@ public class Day03 : IDayPartOne, IDayPartTwo
                 var adjacentCoordinates = grid.GetSurroundingCoordinates(coordinate);
                 if (!isSymbolAdjacent)
                 {
-                    isSymbolAdjacent = adjacentCoordinates.Any(
-                        c => !int.TryParse(c.Value, out _) && !c.Value.Equals(".")
+                    isSymbolAdjacent = adjacentCoordinates.Any(c =>
+                        !int.TryParse(c.Value, out _) && !c.Value.Equals(".")
                     );
                 }
 

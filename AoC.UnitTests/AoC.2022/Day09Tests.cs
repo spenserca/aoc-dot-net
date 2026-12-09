@@ -41,7 +41,7 @@ public class Day09Tests
     )]
     public void DayNinePartTwo_TestInput()
     {
-        var input = new[] { "R 5", "U 8", "L 8", "D 3", "R 17", "D 10", "L 25", "U 20", };
+        var input = new[] { "R 5", "U 8", "L 8", "D 3", "R 17", "D 10", "L 25", "U 20" };
 
         var actual = _underTest.PartTwo(input);
 

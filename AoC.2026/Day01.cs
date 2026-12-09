@@ -2,7 +2,7 @@
 
 namespace AoC._2026;
 
-public class Day01: IDayPartOne, IDayPartTwo
+public class Day01 : IDayPartOne, IDayPartTwo
 {
     public string Title => "--- Day 1: Dusty Shed ---";
 
@@ -16,8 +16,10 @@ public class Day01: IDayPartOne, IDayPartTwo
                 counts[i] += 1;
             }
         }
-        
-        var top3 = counts.OrderByDescending(x => x.Value).Take(3)
+
+        var top3 = counts
+            .OrderByDescending(x => x.Value)
+            .Take(3)
             .Select(kvp => Convert.ToInt32(kvp.Key));
 
         return top3.Aggregate((x, y) => x * y);
@@ -33,8 +35,10 @@ public class Day01: IDayPartOne, IDayPartTwo
                 counts[i] += 1;
             }
         }
-        
-        var top3 = counts.OrderByDescending(x => x.Value).TakeLast(3)
+
+        var top3 = counts
+            .OrderByDescending(x => x.Value)
+            .TakeLast(3)
             .Select(kvp => Convert.ToInt32(kvp.Key));
 
         return top3.Aggregate((x, y) => x * y);

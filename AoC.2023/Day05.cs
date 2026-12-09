@@ -81,7 +81,7 @@ public class Day05 : IDayPartOne, IDayPartTwo
                         SourceStart = sourceStart,
                         SourceEnd = sourceStart + rangeLength - 1,
                         DestinationStart = destinationStart,
-                        DestinationEnd = destinationStart + rangeLength - 1
+                        DestinationEnd = destinationStart + rangeLength - 1,
                     }
                 );
             }
@@ -92,8 +92,8 @@ public class Day05 : IDayPartOne, IDayPartTwo
 
     private static long GetDestinationValue(List<SourceDestinationMapping> maps, long lookupValue)
     {
-        var sourceDestinationMapping = maps.FirstOrDefault(
-            v => v.SourceStart <= lookupValue && v.SourceEnd >= lookupValue
+        var sourceDestinationMapping = maps.FirstOrDefault(v =>
+            v.SourceStart <= lookupValue && v.SourceEnd >= lookupValue
         );
         return sourceDestinationMapping is not null
             ? GetDestinationValue(sourceDestinationMapping, lookupValue)

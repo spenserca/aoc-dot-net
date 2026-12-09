@@ -5,19 +5,18 @@ namespace AoC._2023;
 
 public class Day01 : IDayPartOne, IDayPartTwo
 {
-    private readonly Dictionary<string, string> _digitWordToStringValueMap =
-        new()
-        {
-            ["one"] = "1",
-            ["two"] = "2",
-            ["three"] = "3",
-            ["four"] = "4",
-            ["five"] = "5",
-            ["six"] = "6",
-            ["seven"] = "7",
-            ["eight"] = "8",
-            ["nine"] = "9",
-        };
+    private readonly Dictionary<string, string> _digitWordToStringValueMap = new()
+    {
+        ["one"] = "1",
+        ["two"] = "2",
+        ["three"] = "3",
+        ["four"] = "4",
+        ["five"] = "5",
+        ["six"] = "6",
+        ["seven"] = "7",
+        ["eight"] = "8",
+        ["nine"] = "9",
+    };
 
     private const string DigitOnlyPattern = "[0-9]";
     private readonly Regex _partOneForwardRegex = new(DigitOnlyPattern);
@@ -26,8 +25,10 @@ public class Day01 : IDayPartOne, IDayPartTwo
     private const string DigitAndStringValuePattern =
         "(\\d)|(one|two|three|four|five|six|seven|eight|nine)";
     private readonly Regex _partTwoForwardRegex = new(DigitAndStringValuePattern);
-    private readonly Regex _partTwoBackwardRegex =
-        new(DigitAndStringValuePattern, RegexOptions.RightToLeft);
+    private readonly Regex _partTwoBackwardRegex = new(
+        DigitAndStringValuePattern,
+        RegexOptions.RightToLeft
+    );
 
     public string Title => "--- Day 1: Trebuchet?! ---";
 

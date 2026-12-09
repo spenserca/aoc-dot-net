@@ -46,7 +46,7 @@ public class Day06 : IDayPartOne, IDayPartTwo
                 0L,
                 0L,
                 0L,
-                0L
+                0L,
             };
 
             lanternFish

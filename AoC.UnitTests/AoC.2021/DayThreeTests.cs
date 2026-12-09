@@ -27,7 +27,7 @@ public class DayThreeTests
             "10000",
             "11001",
             "00010",
-            "01010"
+            "01010",
         };
 
         var actual = _underTest.PartOne(input);
@@ -64,7 +64,7 @@ public class DayThreeTests
             "10000",
             "11001",
             "00010",
-            "01010"
+            "01010",
         };
 
         var actual = _underTest.PartTwo(input);

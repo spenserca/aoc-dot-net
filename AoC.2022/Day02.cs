@@ -11,29 +11,28 @@ public class Day02 : IDayPartOne, IDayPartTwo
     {
         Rock = 1,
         Paper = 2,
-        Scissors = 3
+        Scissors = 3,
     }
 
     private enum GameOutcomesWithScores
     {
         Win = 6,
         Lose = 0,
-        Draw = 3
+        Draw = 3,
     }
 
     public object PartOne(string[] input)
     {
         var totalScore = 0;
-        Dictionary<string, GameActionsWithScores> inputActionToGameActionMap =
-            new()
-            {
-                ["A"] = GameActionsWithScores.Rock,
-                ["B"] = GameActionsWithScores.Paper,
-                ["C"] = GameActionsWithScores.Scissors,
-                ["X"] = GameActionsWithScores.Rock,
-                ["Y"] = GameActionsWithScores.Paper,
-                ["Z"] = GameActionsWithScores.Scissors
-            };
+        Dictionary<string, GameActionsWithScores> inputActionToGameActionMap = new()
+        {
+            ["A"] = GameActionsWithScores.Rock,
+            ["B"] = GameActionsWithScores.Paper,
+            ["C"] = GameActionsWithScores.Scissors,
+            ["X"] = GameActionsWithScores.Rock,
+            ["Y"] = GameActionsWithScores.Paper,
+            ["Z"] = GameActionsWithScores.Scissors,
+        };
 
         foreach (var round in input)
         {
@@ -70,20 +69,18 @@ public class Day02 : IDayPartOne, IDayPartTwo
     public object PartTwo(string[] input)
     {
         var totalScore = 0;
-        Dictionary<string, GameActionsWithScores> inputActionToGameActionMap =
-            new()
-            {
-                ["A"] = GameActionsWithScores.Rock,
-                ["B"] = GameActionsWithScores.Paper,
-                ["C"] = GameActionsWithScores.Scissors
-            };
-        Dictionary<string, GameOutcomesWithScores> inputActionToGameOutcomeMap =
-            new()
-            {
-                ["X"] = GameOutcomesWithScores.Lose,
-                ["Y"] = GameOutcomesWithScores.Draw,
-                ["Z"] = GameOutcomesWithScores.Win
-            };
+        Dictionary<string, GameActionsWithScores> inputActionToGameActionMap = new()
+        {
+            ["A"] = GameActionsWithScores.Rock,
+            ["B"] = GameActionsWithScores.Paper,
+            ["C"] = GameActionsWithScores.Scissors,
+        };
+        Dictionary<string, GameOutcomesWithScores> inputActionToGameOutcomeMap = new()
+        {
+            ["X"] = GameOutcomesWithScores.Lose,
+            ["Y"] = GameOutcomesWithScores.Draw,
+            ["Z"] = GameOutcomesWithScores.Win,
+        };
 
         foreach (var round in input)
         {
@@ -119,12 +116,11 @@ public class Day02 : IDayPartOne, IDayPartTwo
             GameActionsWithScores.Rock => GameActionsWithScores.Scissors,
             GameActionsWithScores.Paper => GameActionsWithScores.Rock,
             GameActionsWithScores.Scissors => GameActionsWithScores.Paper,
-            _
-                => throw new InvalidEnumArgumentException(
-                    nameof(opponentAction),
-                    (int)opponentAction,
-                    typeof(GameActionsWithScores)
-                )
+            _ => throw new InvalidEnumArgumentException(
+                nameof(opponentAction),
+                (int)opponentAction,
+                typeof(GameActionsWithScores)
+            ),
         };
     }
 
@@ -135,12 +131,11 @@ public class Day02 : IDayPartOne, IDayPartTwo
             GameActionsWithScores.Rock => GameActionsWithScores.Paper,
             GameActionsWithScores.Paper => GameActionsWithScores.Scissors,
             GameActionsWithScores.Scissors => GameActionsWithScores.Rock,
-            _
-                => throw new InvalidEnumArgumentException(
-                    nameof(opponentAction),
-                    (int)opponentAction,
-                    typeof(GameActionsWithScores)
-                )
+            _ => throw new InvalidEnumArgumentException(
+                nameof(opponentAction),
+                (int)opponentAction,
+                typeof(GameActionsWithScores)
+            ),
         };
     }
 }

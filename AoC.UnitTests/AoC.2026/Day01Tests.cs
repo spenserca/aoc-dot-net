@@ -12,15 +12,34 @@ public class Day01Tests
     {
         var input = new[]
         {
-            "57", "57", "55", "57", "76", "78", "57", "45", "43", "78", "43", "76", "43", "78", "57", "45", "57", "76",
-            "43", "43", "76"
+            "57",
+            "57",
+            "55",
+            "57",
+            "76",
+            "78",
+            "57",
+            "45",
+            "43",
+            "78",
+            "43",
+            "76",
+            "43",
+            "78",
+            "57",
+            "45",
+            "57",
+            "76",
+            "43",
+            "43",
+            "76",
         };
 
         var actual = _sut.PartOne(input);
 
         actual.Should().Be(186276);
     }
-    
+
     [Fact(DisplayName = "gets the product of the 3 most common ids in the list for my input")]
     public void DayOnePartOne_ActualInput()
     {
@@ -30,21 +49,40 @@ public class Day01Tests
 
         actual.Should().Be(43117448);
     }
-    
+
     [Fact(DisplayName = "gets the product of the 3 least common ids in the list")]
     public void DayOnePartTwo_TestInput()
     {
         var input = new[]
         {
-            "57", "57", "55", "57", "76", "78", "57", "45", "43", "78", "43", "76", "43", "78", "57", "45", "57", "76",
-            "43", "43", "76"
+            "57",
+            "57",
+            "55",
+            "57",
+            "76",
+            "78",
+            "57",
+            "45",
+            "43",
+            "78",
+            "43",
+            "76",
+            "43",
+            "78",
+            "57",
+            "45",
+            "57",
+            "76",
+            "43",
+            "43",
+            "76",
         };
 
         var actual = _sut.PartTwo(input);
 
         actual.Should().Be(193050);
     }
-    
+
     [Fact(DisplayName = "gets the product of the 3 least common ids in the list for my input")]
     public void DayOnePartTwo_ActualInput()
     {
