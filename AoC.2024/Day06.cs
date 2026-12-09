@@ -18,55 +18,43 @@ public class Day06: IDayPartOne
         {
             if (guardPosition.Value == "^")
             {
-                while (guardPosition is not null)
+                while (guardPosition is not null || (guardPosition?.Value is not null && guardPosition.Value != "#"))
                 {
-                    if (guardPosition.Value == "#")
-                    {
-                        guardPosition = guardPosition with { Value = ">" };
-                        break;
-                    }
                     guardPosition = grid.GetValueInDirection(guardPosition, Direction.Up);
                     distinctPositions.Add(guardPosition!);
                 }
+
+                if (guardPosition != null) guardPosition = guardPosition with { Value = ">" };
             }
             else if (guardPosition.Value == ">")
             {
-                while (guardPosition is not null)
+                while (guardPosition is not null || (guardPosition?.Value is not null && guardPosition.Value != "#"))
                 {
-                    if (guardPosition.Value == "#")
-                    {
-                        guardPosition = guardPosition with { Value = "v" };
-                        break;
-                    }
                     guardPosition = grid.GetValueInDirection(guardPosition, Direction.Right);
                     distinctPositions.Add(guardPosition!);
                 }
+
+                if (guardPosition != null) guardPosition = guardPosition with { Value = "v" };
             }
             else if (guardPosition.Value == "v")
             {
-                while (guardPosition is not null)
+                while (guardPosition is not null || (guardPosition?.Value is not null && guardPosition.Value != "#"))
                 {
-                    if (guardPosition.Value == "#")
-                    {
-                        guardPosition = guardPosition with { Value = "<" };
-                        break;
-                    }
                     guardPosition = grid.GetValueInDirection(guardPosition, Direction.Down);
                     distinctPositions.Add(guardPosition!);
                 }
+
+                if (guardPosition != null) guardPosition = guardPosition with { Value = "<" };
             }
             else if (guardPosition.Value == "<")
             {
-                while (guardPosition is not null)
+                while (guardPosition is not null || (guardPosition?.Value is not null && guardPosition.Value != "#"))
                 {
-                    if (guardPosition.Value == "#")
-                    {
-                        guardPosition = guardPosition with { Value = "^" };
-                        break;
-                    }
                     guardPosition = grid.GetValueInDirection(guardPosition, Direction.Left);
                     distinctPositions.Add(guardPosition!);
                 }
+
+                if (guardPosition != null) guardPosition = guardPosition with { Value = "^" };
             }
         }
 
