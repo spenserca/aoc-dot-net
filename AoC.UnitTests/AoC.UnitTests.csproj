@@ -2,7 +2,7 @@
 
     <PropertyGroup>
         <IsPackable>false</IsPackable>
-        <TargetFramework>net8.0</TargetFramework>
+        <TargetFramework>net10.0</TargetFramework>
         <Nullable>enable</Nullable>
     </PropertyGroup>
 
@@ -26,6 +26,7 @@
         <ProjectReference Include="..\AoC.2022\AoC.2022.csproj" />
         <ProjectReference Include="..\AoC.2023\AoC.2023.csproj" />
         <ProjectReference Include="..\AoC.2024\AoC.2024.csproj" />
+        <ProjectReference Include="..\AoC.2026\AoC.2026.csproj" />
     </ItemGroup>
 
     <ItemGroup>
@@ -36,6 +37,9 @@
           <CopyToOutputDirectory>Always</CopyToOutputDirectory>
         </None>
         <None Update="AoC.2024\Data\Day03.txt">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </None>
+        <None Update="AoC.2026\Data\Day01.txt">
           <CopyToOutputDirectory>Always</CopyToOutputDirectory>
         </None>
     </ItemGroup>
