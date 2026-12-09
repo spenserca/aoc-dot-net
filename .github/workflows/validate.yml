@@ -25,6 +25,6 @@ jobs:
           
           dotnet tool restore
           
-          dotnet csharpier --check $GITHUB_WORKSPACE
+          dotnet csharpier check $GITHUB_WORKSPACE
           
           dotnet test AoC.UnitTests/AoC.UnitTests.csproj

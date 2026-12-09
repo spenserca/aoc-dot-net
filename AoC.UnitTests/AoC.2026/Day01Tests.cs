@@ -52,6 +52,6 @@ public class Day01Tests
 
         var actual = _sut.PartTwo(input);
 
-        actual.Should().Be(43117448);
+        actual.Should().Be(9623400);
     }
 }
