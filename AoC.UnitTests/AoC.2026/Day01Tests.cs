@@ -40,7 +40,10 @@ public class Day01Tests
         actual.Should().Be(186276);
     }
 
-    [Fact(DisplayName = "gets the product of the 3 most common ids in the list for my input", Skip = "no real input in source control")]
+    [Fact(
+        DisplayName = "gets the product of the 3 most common ids in the list for my input",
+        Skip = "no real input in source control"
+    )]
     public void DayOnePartOne_ActualInput()
     {
         var input = FileReader.ReadAllLines(TestDataFile);
@@ -83,7 +86,10 @@ public class Day01Tests
         actual.Should().Be(193050);
     }
 
-    [Fact(DisplayName = "gets the product of the 3 least common ids in the list for my input", Skip = "no real input in source control")]
+    [Fact(
+        DisplayName = "gets the product of the 3 least common ids in the list for my input",
+        Skip = "no real input in source control"
+    )]
     public void DayOnePartTwo_ActualInput()
     {
         var input = FileReader.ReadAllLines(TestDataFile);
