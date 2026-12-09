@@ -34,4 +34,31 @@ public class Day02Tests
 
         actual.Should().Be(3529);
     }
+
+    [Theory(DisplayName = "gets the max distance travelled by the program instructions")]
+    [InlineData("rybryb", 32)]
+    [InlineData("vrvbvg", 33)]
+    [InlineData("groovyyoyo", 55)]
+    [InlineData("roygbvroygbvroygbv", 103)]
+    public void DayTwoPartTwo_TestInput(string value, int expected)
+    {
+        var input = new[] { value };
+
+        var actual = _sut.PartTwo(input);
+
+        actual.Should().Be(expected);
+    }
+
+    [SkippableFact(
+        TestDataFile,
+        DisplayName = "gets the max distance travelled by the program instructions for my input"
+    )]
+    public void DayTwoPartTwo_ActualInput()
+    {
+        var input = FileReader.ReadAllLines(TestDataFile);
+
+        var actual = _sut.PartTwo(input);
+
+        actual.Should().Be(5815);
+    }
 }
